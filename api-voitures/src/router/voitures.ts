@@ -11,8 +11,8 @@ voituresRouter.get("/", async (req, res) => {
     res.json(voitures);
 });
 
-voituresRouter.get("/get-this-one", async (req, res) => {
-    const id = parseInt(req.query.id as string);
+voituresRouter.get("/:id", async (req, res) => {
+    const id = parseInt(req.params.id);
     const voiture = await prisma.voiture.findFirst({ where: { id: id } });
     res.json(voiture);
 });
