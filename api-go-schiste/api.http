@@ -2,3 +2,39 @@
 
 ### GET all schistes
 GET {{baseUrl}}/api/schistes
+
+
+### POST schistes
+POST {{baseUrl}}/api/schistes
+Content-Type: application/json
+
+{
+    "data":{
+    "nom":"Le Fenouillet",
+    "origine":"Massif des Maures",
+    "profondeur":5000,
+    "description":"À l'Ouest du Massif des Maures, près de la ville d'Hyères-les-Palmiers, affleurent des roches dont le débit en feuillets est caractéristique de roches peu métamorphisées : les schistes. Leurs feuillets fins peuvent renfermer en abondance de microscopiques paillettes de mica blanc (séricite), ce qui les rend très doux au toucher. Les schistes sériciteux sont nommés «phyllades» sur la légende et la notice de la carte géologique Hyères-Porquerolles à 1/50 000."
+    }
+}
+
+
+### GET schistes by ID
+GET {{baseUrl}}/api/schistes/2
+
+
+### UPDATE schistes by ID
+PUT  {{baseUrl}}/api/schistes/2
+Content-Type: application/json
+
+{
+    "data":{
+    "nom":"Le Fenouillet",
+    "origine":"Massif des Maures",
+    "profondeur":5000,
+    "description":"À l'Ouest du Massif des Maures, près de la ville d'Hyères-les-Palmiers, affleurent des roches dont le débit en feuillets est caractéristique de roches peu métamorphisées : les schistes. Leurs feuillets fins peuvent renfermer en abondance de microscopiques paillettes de mica blanc (séricite), ce qui les rend très doux au toucher. Les schistes sériciteux sont nommés «phyllades» sur la légende et la notice de la carte géologique Hyères-Porquerolles à 1/50 000."
+    }
+    
+}
+
+### DELETE schistes by ID
+DELETE {{baseUrl}}/api/schistes/2
