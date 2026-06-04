@@ -20,7 +20,7 @@ Content-Type: application/json
 }
 
 ### Get all voitures
-GET http://localhost:1992/voitures/get-all
+GET http://localhost:1992/voitures/
 Authorization: Bearer {{token}}
 
 ### Get one voiture (by query param)

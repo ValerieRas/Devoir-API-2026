@@ -6,7 +6,7 @@ const prisma = new PrismaClient();
 
 export const voituresRouter = Router();
 
-voituresRouter.get("/get-all", async (req, res) => {
+voituresRouter.get("/", async (req, res) => {
     const voitures = await prisma.voiture.findMany();
     res.json(voitures);
 });
