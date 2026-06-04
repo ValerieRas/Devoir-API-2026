@@ -35,3 +35,6 @@ Content-Type: application/json
     }
     
 }
+
+### DELETE schistes by ID
+DELETE {{baseUrl}}/api/schistes/2
