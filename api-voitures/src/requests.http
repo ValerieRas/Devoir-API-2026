@@ -40,7 +40,7 @@ Authorization: Bearer {{token}}
 }
 
 ### Update voiture (PATCH, id in path, body wrapped in data)
-PATCH http://localhost:1992/voitures/update/1
+PATCH http://localhost:1992/voitures/1
 Content-Type: application/json
 Authorization: Bearer {{token}}
 
