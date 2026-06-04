@@ -49,10 +49,11 @@ voituresRouter.patch("/:id", checkToken, async (req, res) => {
     }
 });
 
-voituresRouter.delete("/delete", checkToken, async (req, res) => {
-    const actual = await prisma.voiture.findFirst({ where: { id: parseInt(req.query.id as string) } });
+voituresRouter.delete("/:id", checkToken, async (req, res) => {
+    const id = parseInt(req.params.id);
+    const actual = await prisma.voiture.findFirst({ where: { id: id } });
     if (actual) {
-        await prisma.voiture.delete({ where: { id: parseInt(req.query.id as string) } });
+        await prisma.voiture.delete({ where: { id: id} });
         res.json(actual);
     }
     else {

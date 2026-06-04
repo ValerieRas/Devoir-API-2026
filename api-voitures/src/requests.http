@@ -52,5 +52,5 @@ Authorization: Bearer {{token}}
 }
 
 ### Delete voiture (by query param)
-DELETE http://localhost:1992/voitures/delete?id=1
+DELETE http://localhost:1992/voitures/1
 Authorization: Bearer {{token}}
