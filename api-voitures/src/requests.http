@@ -28,7 +28,7 @@ GET http://localhost:1992/voitures/1
 Authorization: Bearer {{token}}
 
 ### Create voiture (body wrapped in data)
-POST http://localhost:1992/voitures/create
+POST http://localhost:1992/voitures/
 Content-Type: application/json
 Authorization: Bearer {{token}}
 

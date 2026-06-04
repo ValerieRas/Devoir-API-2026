@@ -17,7 +17,7 @@ voituresRouter.get("/:id", async (req, res) => {
     res.json(voiture);
 });
 
-voituresRouter.post("/create", checkToken, async (req, res) => {
+voituresRouter.post("/", checkToken, async (req, res) => {
     const { name, price } = req.body.data;
     if(!name || !price){
         res.status(400).send("Missing required information");
